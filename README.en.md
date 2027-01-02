@@ -38,3 +38,9 @@ python -m http.server 8080 --bind 127.0.0.1
 ```
 
 Open <http://127.0.0.1:8080/>. The first model load may take a moment. [Third-party notices](THIRD_PARTY_NOTICES.txt) cover the bundled resources.
+
+## License
+
+This repository contains a built site. Its original particle effects, gesture controls and greeting-card logic are covered by the [MIT License](LICENSE).
+
+Three.js, Vue, MediaPipe, models, fonts and icons retain their own terms. See the [third-party notices](THIRD_PARTY_NOTICES.txt). The demo animation, separate media assets and user-written greetings are outside this software grant.
